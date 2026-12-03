@@ -1,0 +1,181 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4eee2">
+  <meta name="description" content="A little digital scrapbook celebrating 22 years of Anamika and Rajeev.">
+  <title>Project Forever — Anamika & Rajeev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="wordmark" href="#cover" aria-label="Project Forever home">
+      <span class="wordmark-mark">✳</span>
+      <span>PROJECT <b>FOREVER</b></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#story">Our story</a>
+      <a href="#memories">Memories</a>
+      <a href="#letter">A letter</a>
+    </nav>
+    <button class="music-button" id="musicToggle" type="button" aria-pressed="false">
+      <span class="music-icon" aria-hidden="true">♫</span>
+      <span id="musicLabel">Play music</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="cover section-shell" id="cover" aria-labelledby="coverTitle">
+      <div class="cover-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE SOMETHING FOR YOU BOTH</p>
+        <p class="cover-kicker">To Anamika &amp; Rajeev</p>
+        <h1 id="coverTitle">22 years.<br><em>One beautiful</em><br>story.</h1>
+        <p class="cover-subtitle">A scrapbook of the little moments, the big ones, and everything in between.</p>
+        <p class="hindi-line">22 साल का साथ, अनगिनत यादें।</p>
+        <button class="primary-button" id="openStory" type="button">
+          Open your story <span aria-hidden="true">↗</span>
+        </button>
+        <p class="cover-footnote">MADE WITH LOVE, BY YOUR SON</p>
+      </div>
+
+      <div class="cover-art" aria-label="A scrapbook photograph of Anamika and Rajeev">
+        <div class="paper-slip slip-one">the best is yet to come</div>
+        <div class="tape tape-top"></div>
+        <figure class="polaroid polaroid-cover photo-frame">
+          <img src="assets/parents.jpg" alt="Anamika and Rajeev together" data-fallback="A favourite photograph of you both">
+          <div class="photo-fallback"><span>✳</span><b>A favourite photograph<br>of you both</b><small>ADD YOUR PHOTO</small></div>
+          <figcaption>my favourite people ♡</figcaption>
+        </figure>
+        <div class="stamp">22<br><small>YEARS</small></div>
+        <div class="doodle-heart" aria-hidden="true">♡</div>
+        <div class="paper-slip slip-two">always &amp; forever</div>
+      </div>
+      <div class="cover-bottom"><span>DECEMBER 03, 2026</span><span>TURN THE PAGE <span aria-hidden="true">↓</span></span></div>
+    </section>
+
+    <section class="intro-band" id="story">
+      <div class="section-shell intro-inner">
+        <p class="eyebrow">CHAPTER ONE · THE STORY SO FAR</p>
+        <h2>Some things become<br><em>more beautiful with time.</em></h2>
+        <p class="intro-text">Twenty-two years of choosing each other, building a home, making memories, and finding a hundred little reasons to keep going together.</p>
+        <p class="hindi-line">हर दिन एक नई याद, हर याद में थोड़ा और प्यार।</p>
+        <div class="chapter-mark">I</div>
+      </div>
+    </section>
+
+    <section class="memory-section section-shell" id="memories">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">CHAPTER TWO · THE PHOTO ALBUM</p>
+          <h2>Little pieces of <em>forever.</em></h2>
+        </div>
+        <p class="section-aside">A few moments from a story<br>that is still being written.</p>
+      </div>
+
+      <div class="photo-grid">
+        <button class="memory-card card-large photo-frame" type="button" data-photo="assets/parents.jpg" data-caption="The two people who make this family feel like home.">
+          <span class="photo-label">THE TWO OF YOU</span>
+          <img src="assets/parents.jpg" alt="Anamika and Rajeev together" loading="lazy">
+          <span class="photo-fallback"><b>Favourite picture</b><small>ADD parents.jpg</small></span>
+          <span class="card-caption">My favourite team <i>♡</i></span>
+        </button>
+        <button class="memory-card card-family photo-frame" type="button" data-photo="assets/family.jpg" data-caption="The moments that made us a family.">
+          <span class="photo-label">OUR LITTLE WORLD</span>
+          <img src="assets/family.jpg" alt="A family memory" loading="lazy">
+          <span class="photo-fallback"><b>Family memories</b><small>ADD family.jpg</small></span>
+          <span class="card-caption">Home is wherever we are <i>♡</i></span>
+        </button>
+        <button class="memory-card card-recent photo-frame" type="button" data-photo="assets/recent.jpg" data-caption="A recent memory worth keeping close.">
+          <span class="photo-label">THE PRESENT</span>
+          <img src="assets/recent.jpg" alt="A recent photograph together" loading="lazy">
+          <span class="photo-fallback"><b>Recent moments</b><small>ADD recent.jpg</small></span>
+          <span class="card-caption">Still making memories <i>♡</i></span>
+        </button>
+        <button class="memory-card card-fun photo-frame" type="button" data-photo="assets/memories.jpg" data-caption="The silly, spontaneous moments are often the best ones.">
+          <span class="photo-label">THE UNPLANNED ONES</span>
+          <img src="assets/memories.jpg" alt="A fun family memory" loading="lazy">
+          <span class="photo-fallback"><b>The funny ones</b><small>ADD memories.jpg</small></span>
+          <span class="card-caption">A little chaos, a lot of love <i>♡</i></span>
+        </button>
+      </div>
+      <p class="gallery-note">Tap any photograph to take a closer look. <span>♡</span></p>
+    </section>
+
+    <section class="timeline-section">
+      <div class="section-shell timeline-inner">
+        <p class="eyebrow">CHAPTER THREE · 22 YEARS TOGETHER</p>
+        <h2>Not just the milestones.<br><em>All the moments between.</em></h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-number">01</span>
+            <div><h3>The beginning</h3><p>Every story has a first page. Yours became the start of something that would grow into a lifetime of memories.</p><small>एक खूबसूरत शुरुआत।</small></div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-number">02</span>
+            <div><h3>Building a home</h3><p>Not just a place, but a feeling. Made from everyday routines, shared responsibilities, laughter, and care.</p><small>जहाँ प्यार है, वहीं घर है।</small></div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-number">03</span>
+            <div><h3>Growing together</h3><p>Through changing seasons and new chapters, you kept adding to the story, one ordinary day at a time.</p><small>साथ चलते हुए, साथ बढ़ते हुए।</small></div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-number">04</span>
+            <div><h3>And the story continues</h3><p>Twenty-two years down. So many memories made. And plenty of blank pages still waiting.</p><small>अभी तो कहानी बाकी है।</small></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="letter-section section-shell" id="letter">
+      <div class="letter-decoration" aria-hidden="true">♡</div>
+      <div class="letter-paper">
+        <p class="eyebrow">THE LAST PAGE · FROM YOUR SON</p>
+        <h2>Dear Mum &amp; Dad,</h2>
+        <div class="letter-body">
+          <p>Happy 22nd anniversary! ❤️</p>
+          <p>I may not always say it, but I notice the little things you do for our family. The care, the patience, the support, and all the ways you make a house feel like home.</p>
+          <p>Thank you for giving me a family, for being there through every chapter, and for showing me what it means to stand by the people you love.</p>
+          <p>I hope the years ahead bring you even more reasons to laugh, more places to explore, and countless new memories to make together.</p>
+          <p class="hindi-letter">आप दोनों मेरे लिए सबसे खास हैं। आपके साथ, प्यार और आशीर्वाद के लिए दिल से शुक्रिया।</p>
+          <p>Here's to the 22 years behind you, and all the beautiful ones still ahead.</p>
+        </div>
+        <div class="letter-signoff">With all my love, <span>Your son ♡</span></div>
+        <div class="letter-stamp">ALWAYS<br>YOUR<br>BIGGEST<br>FAN</div>
+      </div>
+    </section>
+
+    <section class="closing-section">
+      <div class="closing-inner">
+        <p class="eyebrow">HAPPY ANNIVERSARY</p>
+        <h2>Anamika <span>&amp;</span> Rajeev</h2>
+        <p class="closing-hindi">आप दोनों की जोड़ी हमेशा यूँ ही बनी रहे।</p>
+        <p class="closing-line">22 years down. Forever to go.</p>
+        <div class="closing-flower" aria-hidden="true">✳</div>
+        <p class="made-line">THIS LITTLE CORNER OF THE INTERNET WAS MADE JUST FOR YOU.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>PROJECT FOREVER</span>
+    <span>MADE WITH LOVE · 2026</span>
+  </footer>
+
+  <audio id="backgroundMusic" src="assets/music.mp3" preload="none" loop></audio>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Photograph viewer">
+    <button class="lightbox-close" id="closeLightbox" type="button" aria-label="Close photograph">×</button>
+    <img id="lightboxImage" alt="">
+    <p id="lightboxCaption"></p>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
